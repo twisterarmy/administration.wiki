@@ -4,7 +4,7 @@ Freedom Movement - people who respect freedom of speech, privacy and software so
 
 Official Twister Project - all official resources related to the twister p2p microblogging platform (http://twister.net.co, https://github.com/miguelfreitas/twister-core)
 
-Twister Army - is unofficial, non-commercial organisation, coordinated by the Core Team
+Twister Army - is unofficial, non-commercial organisation, coordinated by the Core Team and supported by volunteers
 
 Twister Army Statute - document, that defines organisation targets, principles and membership rights
 
