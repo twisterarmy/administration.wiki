@@ -1,0 +1,25 @@
+### Definitions
+
+Freedom Movement - people who respect freedom of speech, privacy and software solutions that contribute to these targets
+
+Official Twister Project - all official resources related to the twister p2p microblogging platform (http://twister.net.co, https://github.com/miguelfreitas/twister-core)
+
+Twister Army - is unofficial, non-commercial organisation, initialised and supported by volunteers 
+
+Twister Army Statute - document, that defines organisation targets, principles and membership rights
+
+Twister Army Foundation - regulated by the Foundation Reglament (_link_) actives and all related resources to support and improve Official Twister Project infrastructure
+
+Core Team - members, who have full rights (regulated by this Reglament) to all organisation resources (at this moment: https://github.com/twisterarmy, \@twisterarmy primary key, Twister Army Foundation)
+
+### Targets 
+ 
+Twister Army initialised to support, improve and promote the Official Twister Project project and it infrastructure. 
+
+### Principles
+
+Twister Army guarantees to respect the Freedom Movement and one of its child product - an Official Twister Project  
+
+### Membership
+
+### Statute Versioning
