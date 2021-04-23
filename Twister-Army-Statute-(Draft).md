@@ -23,20 +23,5 @@ Twister Army initialized to support, improve and promote the Official Twister Pr
 Twister Army guarantees to respect the Freedom Movement and one of its child product - an Official Twister Project  
 
 ### Membership
-
-### Resources 
-
-https://github.com/twisterarmy/twister-html
-
-Repository for fix the issues and implement new features for the Official Twister Project repository.  
-
-**Usage conditions**  
-All changes must correspond to the official contribution [requirements](https://github.com/miguelfreitas/twister-html#contribute). 
-
---
-
-https://github.com/twisterarmy/archive  
-
-Archive repository for all collected data about the twister project.  
  
 ### Statute Versioning
