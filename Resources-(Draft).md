@@ -25,6 +25,8 @@ Archive repository for all collected data about the twister project.
 
 **Usage conditions**  
 
+Rights reserving, no derivatives in the storage.  
+
 **Contributors**  
 
 Members, Guests   
