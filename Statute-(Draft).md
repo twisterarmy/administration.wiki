@@ -8,9 +8,9 @@
 
 `Twister Army Statute` - document, that defines organisation targets, principles, membership rights and operational coordination  
 
-`Twister Army Foundation` - regulated by the Foundation Reglament (_link_) actives and all related resources to support and improve Official Twister Project infrastructure
+`Twister Army Fundation` - regulated by the Fundation Reglament (_link_) actives and all related resources to support and improve Official Twister Project infrastructure
 
-`Core Team` - members, who have full rights (regulated by this document) to all organisation resources (at this moment: https://github.com/twisterarmy, \@twisterarmy primary key, Twister Army Foundation)
+`Core Team` - members, who have full rights (regulated by this document) to all organisation resources (at this moment: https://github.com/twisterarmy, \@twisterarmy primary key, Twister Army Fundation)
 
 `Volunteers` - people who take part in Twister Army project and inherit it targets
 
